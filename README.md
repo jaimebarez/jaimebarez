@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Jaime
 
-<!--
-**jaimebarez/jaimebarez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Data & Software Engineer with **15+ years** of experience designing data pipelines, cloud platforms, APIs, and automated data quality across pharma, travel, fintech, energy, and telecom. Currently pursuing the **Official MSc in Artificial Intelligence Applied to Software Engineering** at U-tad (2026–2027).
 
-Here are some ideas to get you started:
+#### What I Work With
+- **Data & Cloud:** Python, SQL, Snowflake, Spark / PySpark, AWS (Glue, Lambda, Step Functions, EMR, Athena, S3), GCP (BigQuery, Cloud Composer / Airflow), Terraform, CI/CD
+- **Applied AI & ML:** NLP, text classification, neural networks, embeddings, LLM/RAG workflows, evaluation & reproducibility
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured on GitHub
+- **[`spanish-political-tweets-classifier`](https://github.com/jaimebarez/spanish-political-tweets-classifier)** — Multiclass NLP text classification from scratch on 208k Spanish tweets (Linear SVM with dual word/character TF-IDF + custom Transformer, `0.8338` macro F1)
+
+#### Open Source Contributions
+- **[`Koenkk/zigbee-herdsman-converters#13002`](https://github.com/Koenkk/zigbee-herdsman-converters/pull/13002)** — Contributed support for a new smart blinds device in Zigbee2MQTT (commonly used with Home Assistant) to enable integration of hardware I installed.
